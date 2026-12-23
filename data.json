@@ -1,24 +1,71 @@
 {
-  "libraryData": [],
-  "researchData": [
+  "libraryData": [
     {
-      "id": "res-1",
-      "type": "article",
-      "title": "The Role of Tajweed in Qur'anic Understanding",
-      "author": "Al Bayan Research Desk",
-      "date": "2026-02-10",
-      "abstract": "A concise study on how proper tajweed improves comprehension, reverence, and consistency in Qur'anic recitation.",
-      "content": "Tajweed is not merely a set of phonetic rules; it is a discipline that shapes the reader's relationship with the Qur'an. When articulation points, elongation, and pauses are observed correctly, the meaning becomes clearer and the recitation more dignified.\n\nThis article outlines the foundational rules and their practical impact on comprehension.",
-      "link": "",
+      "id": "folder-1",
+      "type": "folder",
+      "category": "Aqeedah",
+      "title": "Islamic Studies",
+      "description": "Foundational texts and introductory works in Islamic sciences.",
+      "link": "https://drive.google.com/drive/folders/your-main-folder-link",
+      "cover": "",
       "tags": [
-        "tajweed",
-        "quran",
-        "recitation"
+        "foundations",
+        "intro"
       ],
-      "category": "Qur'an",
-      "createdAt": "2026-02-10T00:00:00.000Z",
-      "updatedAt": "2026-02-10T00:00:00.000Z"
-    },
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z",
+      "children": [
+        {
+          "id": "folder-2",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Qur'an & Tajweed",
+          "description": "Recitation rules and tajweed manuals.",
+          "link": "",
+          "cover": "",
+          "tags": [
+            "quran",
+            "tajweed"
+          ],
+          "createdAt": "2026-01-01T00:00:00.000Z",
+          "updatedAt": "2026-01-01T00:00:00.000Z",
+          "children": [
+            {
+              "id": "file-1",
+              "type": "file",
+              "category": "Qur'an",
+              "title": "Intro to Tajweed",
+              "description": "Beginner-friendly tajweed booklet.",
+              "size": "2.3 MB",
+              "link": "YOUR_PDF_LINK_HERE",
+              "tags": [
+                "booklet"
+              ],
+              "createdAt": "2026-01-01T00:00:00.000Z",
+              "updatedAt": "2026-01-01T00:00:00.000Z",
+              "cover": ""
+            }
+          ]
+        },
+        {
+          "id": "folder-3",
+          "type": "folder",
+          "category": "Hadith",
+          "title": "Hadith Studies",
+          "description": "Collections and commentaries.",
+          "link": "",
+          "cover": "",
+          "tags": [
+            "hadith"
+          ],
+          "createdAt": "2026-01-01T00:00:00.000Z",
+          "updatedAt": "2026-01-01T00:00:00.000Z",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "researchData": [
     {
       "id": "res-2",
       "type": "paper",
@@ -39,5 +86,5 @@
     }
   ],
   "customCategories": [],
-  "updatedAt": "2026-12-23T09:33:15.090Z"
+  "updatedAt": "2026-12-23T09:33:22.432Z"
 }
