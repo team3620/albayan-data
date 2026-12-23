@@ -2,24 +2,6 @@
   "libraryData": [],
   "researchData": [
     {
-      "id": "res-1",
-      "type": "article",
-      "title": "The Role of Tajweed in Qur'anic Understanding",
-      "author": "Al Bayan Research Desk",
-      "date": "2026-02-10",
-      "abstract": "A concise study on how proper tajweed improves comprehension, reverence, and consistency in Qur'anic recitation.",
-      "content": "Tajweed is not merely a set of phonetic rules; it is a discipline that shapes the reader's relationship with the Qur'an. When articulation points, elongation, and pauses are observed correctly, the meaning becomes clearer and the recitation more dignified.\n\nThis article outlines the foundational rules and their practical impact on comprehension.",
-      "link": "",
-      "tags": [
-        "tajweed",
-        "quran",
-        "recitation"
-      ],
-      "category": "Qur'an",
-      "createdAt": "2026-02-10T00:00:00.000Z",
-      "updatedAt": "2026-02-10T00:00:00.000Z"
-    },
-    {
       "id": "res-2",
       "type": "paper",
       "title": "Preserving Classical Texts in the Digital Age",
@@ -39,5 +21,5 @@
     }
   ],
   "customCategories": [],
-  "updatedAt": "2026-12-23T10:10:45.007Z"
+  "updatedAt": "2026-12-23T10:11:17.503Z"
 }
