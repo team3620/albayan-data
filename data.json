@@ -14,10 +14,26 @@
       ],
       "createdAt": "2026-12-23T11:16:04.827Z",
       "updatedAt": "2026-12-23T11:16:04.841Z",
-      "children": []
+      "children": [
+        {
+          "id": "folder-1798024622827-jqj8",
+          "type": "folder",
+          "category": "Image",
+          "title": "Roadmap",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1gQBagR8-I94BkQdrQgEN273iVdgFD7-k/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-23T11:17:02.827Z",
+          "updatedAt": "2026-12-23T11:17:02.827Z",
+          "children": []
+        }
+      ]
     }
   ],
   "researchData": [],
-  "customCategories": [],
-  "updatedAt": "2026-12-23T11:16:05.361Z"
+  "customCategories": [
+    "Image"
+  ],
+  "updatedAt": "2026-12-23T11:17:03.333Z"
 }
