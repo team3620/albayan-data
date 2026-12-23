@@ -65,26 +65,7 @@
       ]
     }
   ],
-  "researchData": [
-    {
-      "id": "res-2",
-      "type": "paper",
-      "title": "Preserving Classical Texts in the Digital Age",
-      "author": "Sahil Rashid",
-      "date": "2026-01-18",
-      "abstract": "A research paper examining how digital repositories can safeguard classical Islamic texts while ensuring wide access.",
-      "content": "Digital preservation offers both opportunity and responsibility. This paper reviews archival standards, metadata practices, and access policies needed to protect classical texts for future generations.",
-      "link": "",
-      "tags": [
-        "research",
-        "digital",
-        "manuscripts"
-      ],
-      "category": "Other",
-      "createdAt": "2026-01-18T00:00:00.000Z",
-      "updatedAt": "2026-01-18T00:00:00.000Z"
-    }
-  ],
+  "researchData": [],
   "customCategories": [],
-  "updatedAt": "2026-12-23T09:33:22.432Z"
+  "updatedAt": "2026-12-23T09:33:26.143Z"
 }
