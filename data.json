@@ -1,70 +1,5 @@
 {
-  "libraryData": [
-    {
-      "id": "folder-1",
-      "type": "folder",
-      "category": "Aqeedah",
-      "title": "Islamic Studies",
-      "description": "Foundational texts and introductory works in Islamic sciences.",
-      "link": "https://drive.google.com/drive/folders/your-main-folder-link",
-      "cover": "",
-      "tags": [
-        "foundations",
-        "intro"
-      ],
-      "createdAt": "2026-01-01T00:00:00.000Z",
-      "updatedAt": "2026-01-01T00:00:00.000Z",
-      "children": [
-        {
-          "id": "folder-2",
-          "type": "folder",
-          "category": "Qur'an",
-          "title": "Qur'an & Tajweed",
-          "description": "Recitation rules and tajweed manuals.",
-          "link": "",
-          "cover": "",
-          "tags": [
-            "quran",
-            "tajweed"
-          ],
-          "createdAt": "2026-01-01T00:00:00.000Z",
-          "updatedAt": "2026-01-01T00:00:00.000Z",
-          "children": [
-            {
-              "id": "file-1",
-              "type": "file",
-              "category": "Qur'an",
-              "title": "Intro to Tajweed",
-              "description": "Beginner-friendly tajweed booklet.",
-              "size": "2.3 MB",
-              "link": "YOUR_PDF_LINK_HERE",
-              "tags": [
-                "booklet"
-              ],
-              "createdAt": "2026-01-01T00:00:00.000Z",
-              "updatedAt": "2026-01-01T00:00:00.000Z",
-              "cover": ""
-            }
-          ]
-        },
-        {
-          "id": "folder-3",
-          "type": "folder",
-          "category": "Hadith",
-          "title": "Hadith Studies",
-          "description": "Collections and commentaries.",
-          "link": "",
-          "cover": "",
-          "tags": [
-            "hadith"
-          ],
-          "createdAt": "2026-01-01T00:00:00.000Z",
-          "updatedAt": "2026-01-01T00:00:00.000Z",
-          "children": []
-        }
-      ]
-    }
-  ],
+  "libraryData": [],
   "researchData": [
     {
       "id": "res-1",
@@ -104,5 +39,5 @@
     }
   ],
   "customCategories": [],
-  "updatedAt": "2026-12-23T09:28:01.209Z"
+  "updatedAt": "2026-12-23T09:33:15.090Z"
 }
