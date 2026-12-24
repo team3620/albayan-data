@@ -28,14 +28,16 @@
           ],
           "createdAt": "2026-12-23T12:07:45.254Z",
           "updatedAt": "2026-12-23T12:07:45.260Z",
-          "children": []
+          "children": [],
+          "titleAlt": ""
         }
-      ]
+      ],
+      "titleAlt": ""
     }
   ],
   "researchData": [],
   "customCategories": [
     "Image"
   ],
-  "updatedAt": "2026-12-23T12:07:45.764Z"
+  "updatedAt": "2026-12-24T10:53:49.647Z"
 }
