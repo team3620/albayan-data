@@ -7,13 +7,13 @@
       "title": "al-Hashr",
       "description": "",
       "link": "",
-      "cover": "",
+      "cover": "https://drive.google.com/file/d/1JX_qOEIJzr6mN0I3uyBkRggZ1KokI2Za/view?usp=drivesdk",
       "tags": [
         "Qur'an",
         "Tafseer"
       ],
       "createdAt": "2026-12-23T11:16:04.827Z",
-      "updatedAt": "2026-12-23T11:16:04.841Z",
+      "updatedAt": "2026-12-25T09:33:02.794Z",
       "children": [
         {
           "id": "folder-1798027665254-z1zn",
@@ -56,5 +56,5 @@
   "customCategories": [
     "Image"
   ],
-  "updatedAt": "2026-12-25T09:17:25.774Z"
+  "updatedAt": "2026-12-25T09:33:03.309Z"
 }
