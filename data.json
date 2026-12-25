@@ -21,13 +21,14 @@
           "category": "Qur'an",
           "title": "Roadmap of al-Hashr",
           "description": "",
-          "link": "https://drive.google.com/file/d/1eA3e5HDm2Wm5_0L_EGSmTZ3q1JhPKKBj/view?usp=drivesdk",
+          "link": "https://drive.google.com/file/d/1pePYrUJy1KztXMI2OELrcQSlmJ0KgEVr/view?usp=drivesdk",
           "cover": "",
           "tags": [
-            "Image"
+            "Image",
+            "Mindmap"
           ],
           "createdAt": "2026-12-23T12:07:45.254Z",
-          "updatedAt": "2026-12-23T12:07:45.260Z",
+          "updatedAt": "2026-12-25T15:27:51.681Z",
           "children": [],
           "titleAlt": ""
         },
@@ -56,5 +57,5 @@
   "customCategories": [
     "Image"
   ],
-  "updatedAt": "2026-12-25T09:45:26.422Z"
+  "updatedAt": "2026-12-25T15:27:52.214Z"
 }
