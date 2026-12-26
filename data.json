@@ -116,6 +116,20 @@
           "createdAt": "2026-12-26T07:26:39.541Z",
           "updatedAt": "2026-12-26T07:30:08.841Z",
           "children": []
+        },
+        {
+          "id": "folder-1798277814083-pdeo",
+          "type": "folder",
+          "category": "Other",
+          "title": "Surah Al-Hashr: Verse 1 (The Glorification of All Creation & Divine Might and Wisdom)",
+          "titleAlt": "سورۂ حشر: آیت ۱ (تسبیحِ کائنات اور کمالِ عزت و حکمت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1UZhAZZCQgz2Q4KSO4mJJ518M8uaT3qww/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-26T09:36:54.085Z",
+          "updatedAt": "2026-12-26T09:36:54.104Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -147,5 +161,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T07:30:09.368Z"
+  "updatedAt": "2026-12-26T09:36:54.636Z"
 }
