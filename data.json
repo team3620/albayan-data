@@ -86,15 +86,18 @@
         {
           "id": "folder-1798268952390-5lf6",
           "type": "folder",
-          "category": "Other",
+          "category": "Qur'an",
           "title": "The Treaty of Banu Nadir and Their Breach of Agreement",
           "titleAlt": "بنو نضیر: معاہدہ اور بدعہدی",
           "description": "",
           "link": "https://drive.google.com/file/d/1Y7SoWweVZ0yhpteEis0VetdKrmTUVubY/view?usp=drivesdk",
-          "cover": "",
-          "tags": [],
+          "cover": "https://lh3.googleusercontent.com/d/161Un1dJe0KlMMaxhDx9BV3B_pis9wPac=w1000",
+          "tags": [
+            "Qur'an",
+            "Tafseer"
+          ],
           "createdAt": "2026-12-26T07:09:12.394Z",
-          "updatedAt": "2026-12-26T07:09:12.414Z",
+          "updatedAt": "2026-12-26T07:13:06.347Z",
           "children": []
         }
       ],
@@ -127,5 +130,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T07:09:12.924Z"
+  "updatedAt": "2026-12-26T07:13:06.877Z"
 }
