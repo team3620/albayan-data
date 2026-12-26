@@ -201,6 +201,22 @@
           "createdAt": "2026-12-26T15:25:38.683Z",
           "updatedAt": "2026-12-26T15:29:16.989Z",
           "children": []
+        },
+        {
+          "id": "folder-1798300152338-bnbj",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 6 (The Wealth of Fai & the Reality of Divine Bestowal)",
+          "titleAlt": "سورۂ حشر: آیت ۶ (اموالِ فے اور عطائے الٰہی کی حقیقت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1Qw1qRqCBfLC8DjpxwFqgiMsSlAV51BPA/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Tafseer"
+          ],
+          "createdAt": "2026-12-26T15:49:12.341Z",
+          "updatedAt": "2026-12-26T15:49:12.352Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -232,5 +248,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T15:29:17.498Z"
+  "updatedAt": "2026-12-26T15:49:12.863Z"
 }
