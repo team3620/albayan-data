@@ -65,6 +65,23 @@
           "createdAt": "2026-12-26T06:28:59.159Z",
           "updatedAt": "2026-12-26T06:34:19.981Z",
           "children": []
+        },
+        {
+          "id": "folder-1798267822711-ggtr",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Banu Nadir: History, Lineage & Arrival in Madinah",
+          "titleAlt": "بنو نضیر: تاریخ، نسب اور مدینہ میں آمد",
+          "description": "",
+          "link": "https://drive.google.com/file/d/17MajmW0SyOELHiCrn1vWdCnYTcmq8C0n/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Qur'an",
+            "Commentary"
+          ],
+          "createdAt": "2026-12-26T06:50:22.714Z",
+          "updatedAt": "2026-12-26T06:50:22.721Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -96,5 +113,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T06:34:20.505Z"
+  "updatedAt": "2026-12-26T06:50:23.228Z"
 }
