@@ -82,6 +82,20 @@
           "createdAt": "2026-12-26T06:50:22.714Z",
           "updatedAt": "2026-12-26T06:54:33.428Z",
           "children": []
+        },
+        {
+          "id": "folder-1798268952390-5lf6",
+          "type": "folder",
+          "category": "Other",
+          "title": "The Treaty of Banu Nadir and Their Breach of Agreement",
+          "titleAlt": "بنو نضیر: معاہدہ اور بدعہدی",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1Y7SoWweVZ0yhpteEis0VetdKrmTUVubY/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-26T07:09:12.394Z",
+          "updatedAt": "2026-12-26T07:09:12.414Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -113,5 +127,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T06:54:33.939Z"
+  "updatedAt": "2026-12-26T07:09:12.924Z"
 }
