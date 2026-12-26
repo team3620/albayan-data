@@ -38,7 +38,7 @@
           "category": "Qur'an",
           "title": "Introduction to Surah Al-Hashr",
           "titleAlt": "سورۃ الحشر کا تعارف",
-          "description": "Surah Al-Hashr is the 59th chapter of the Holy Quran, a Madani Surah consisting of 24 verses. Named after the expulsion and gathering of the Banu Nadir tribe from Madinah, it highlights Allah’s power, wisdom, the majesty of the Quran, and His Most Beautiful Names (Asma-ul-Husna). Through historical events, the Surah outlines principles for distributing Mal-e-Fay, praises the brotherhood and selflessness of the Muhajirin and Ansar, exposes the treachery of the hypocrites, and calls believers to honor their covenants and practice piety (Taqwa), sincerity, obedience, and self-accountability in both individual and collective life.",
+          "description": "",
           "link": "https://drive.google.com/file/d/1qT3uHLU3Zw2LFIb-NInVKKTxZ6WzQiCf/view?usp=drivesdk",
           "cover": "https://lh3.googleusercontent.com/d/1oE9GRRfl7Q1NnTFx4WAqBFL1DOeVyR0p=w1000",
           "tags": [
@@ -46,7 +46,7 @@
             "Commentary"
           ],
           "createdAt": "2026-12-24T11:40:16.591Z",
-          "updatedAt": "2026-12-25T09:45:25.899Z",
+          "updatedAt": "2026-12-26T07:14:08.184Z",
           "children": []
         },
         {
@@ -130,5 +130,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T07:13:06.877Z"
+  "updatedAt": "2026-12-26T07:14:08.691Z"
 }
