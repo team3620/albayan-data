@@ -133,6 +133,24 @@
           "createdAt": "2026-12-26T09:36:54.085Z",
           "updatedAt": "2026-12-26T09:39:43.240Z",
           "children": []
+        },
+        {
+          "id": "folder-1798279335990-z88l",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 2 (The Expulsion of Banu Nadir & the Lesson of Fallen Power)",
+          "titleAlt": "سورۂ حشر: آیت ۲ (اخراجِ بنو نضیر اور زوالِ قوت کی عبرت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1mtrYyjyk_4RX8a3bPzloN-XJ3O8wjHk6/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Qur'an",
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-26T10:02:15.990Z",
+          "updatedAt": "2026-12-26T10:02:15.990Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -164,5 +182,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T09:39:43.747Z"
+  "updatedAt": "2026-12-26T10:02:16.499Z"
 }
