@@ -99,6 +99,20 @@
           "createdAt": "2026-12-26T07:09:12.394Z",
           "updatedAt": "2026-12-26T07:13:06.347Z",
           "children": []
+        },
+        {
+          "id": "folder-1798269999540-husu",
+          "type": "folder",
+          "category": "Other",
+          "title": "The Expulsion of Banu Nadir and the Revelation of the Surah",
+          "titleAlt": "بنو نضیر: اخراج اور سورۃ کا نزول",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1AvOhjbWHMaVQnZ2-6OpdzyQ_tkgEsbpN/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-26T07:26:39.541Z",
+          "updatedAt": "2026-12-26T07:26:39.555Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -130,5 +144,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T07:14:30.422Z"
+  "updatedAt": "2026-12-26T07:26:40.070Z"
 }
