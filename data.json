@@ -220,6 +220,20 @@
         }
       ],
       "titleAlt": ""
+    },
+    {
+      "id": "folder-1798303093228-640e",
+      "type": "folder",
+      "category": "Other",
+      "title": "al-Mumtahinah",
+      "titleAlt": "",
+      "description": "",
+      "link": "",
+      "cover": "",
+      "tags": [],
+      "createdAt": "2026-12-26T16:38:13.228Z",
+      "updatedAt": "2026-12-26T16:38:13.233Z",
+      "children": []
     }
   ],
   "researchData": [
@@ -248,5 +262,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T15:52:09.484Z"
+  "updatedAt": "2026-12-26T16:38:13.737Z"
 }
