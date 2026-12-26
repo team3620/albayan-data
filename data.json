@@ -151,6 +151,23 @@
           "createdAt": "2026-12-26T10:02:15.990Z",
           "updatedAt": "2026-12-26T10:06:45.547Z",
           "children": []
+        },
+        {
+          "id": "folder-1798281035434-yykl",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 3 (The Decree of Exile & Punishment in Both Worlds)",
+          "titleAlt": "سورۂ حشر: آیت ۳ (جلاوطنی کا فیصلہ اور دنیا و آخرت کی سزا)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/10UerH_ww_EO8sI9QGnCpsts0K2OwQdlh/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Qur'an",
+            "Tafseer"
+          ],
+          "createdAt": "2026-12-26T10:30:35.437Z",
+          "updatedAt": "2026-12-26T10:30:35.455Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -182,5 +199,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T10:06:46.060Z"
+  "updatedAt": "2026-12-26T10:30:35.968Z"
 }
