@@ -168,6 +168,23 @@
           "createdAt": "2026-12-26T10:30:35.437Z",
           "updatedAt": "2026-12-26T10:33:22.618Z",
           "children": []
+        },
+        {
+          "id": "folder-1798297479141-ffon",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 4 (Opposition to the Messenger ﷺ and Its Consequences)",
+          "titleAlt": "سورۂ حشر: آیت ۴ (رسول ﷺ کی مخالفت اور اس کا انجام)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1XXFS_FPLlRMaR2vbC_TTiP-GHfBNfPdf/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Qur'an",
+            "Tafseer"
+          ],
+          "createdAt": "2026-12-26T15:04:39.146Z",
+          "updatedAt": "2026-12-26T15:04:39.161Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -199,5 +216,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T10:33:23.119Z"
+  "updatedAt": "2026-12-26T15:04:39.665Z"
 }
