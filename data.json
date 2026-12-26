@@ -185,6 +185,22 @@
           "createdAt": "2026-12-26T15:04:39.146Z",
           "updatedAt": "2026-12-26T15:07:08.844Z",
           "children": []
+        },
+        {
+          "id": "folder-1798298738682-zyuq",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 5 (The Matter of the Date Palms & the Siege of Banu Nadir)",
+          "titleAlt": "سورۂ حشر: آیت ۵ (کھجوروں کا معاملہ اور محاصرۂ بنو نضیر)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1EzRj2Kav40-x8zt7wrG_EHZY5ckKd97M/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Tafseer"
+          ],
+          "createdAt": "2026-12-26T15:25:38.683Z",
+          "updatedAt": "2026-12-26T15:25:38.692Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -216,5 +232,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T15:07:09.350Z"
+  "updatedAt": "2026-12-26T15:25:39.204Z"
 }
