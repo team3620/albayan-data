@@ -402,6 +402,23 @@
           "createdAt": "2026-12-27T15:55:13.630Z",
           "updatedAt": "2026-12-27T15:55:13.652Z",
           "children": []
+        },
+        {
+          "id": "folder-1798387938528-7wao",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 7 (Hope of Affection Between Enemies)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۷ (دشمنوں کے درمیان محبت کا امکان)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1ftdE6dpPpUo9PHQnGBl58EDWpMIPoXHS/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1Ae-TjdK4MuwGgVfDvWjX2FsdPTu5eKMY=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T16:12:18.530Z",
+          "updatedAt": "2026-12-27T16:12:18.546Z",
+          "children": []
         }
       ]
     }
@@ -432,5 +449,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T15:55:14.174Z"
+  "updatedAt": "2026-12-27T16:12:19.063Z"
 }
