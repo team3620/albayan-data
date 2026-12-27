@@ -368,6 +368,23 @@
           "createdAt": "2026-12-27T11:22:45.285Z",
           "updatedAt": "2026-12-27T11:22:45.297Z",
           "children": []
+        },
+        {
+          "id": "folder-1798385060052-ew75",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 5 (The Prayer for Protection & Forgiveness)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۵ (دعا برائے تحفظ و مغفرت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1g2lvqOsiyy7biROit1KOWUvyZqrUzD4L/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/14JnipzzSMVLsQvOcGSLedciAJZrVH5lA=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T15:24:20.063Z",
+          "updatedAt": "2026-12-27T15:24:20.091Z",
+          "children": []
         }
       ]
     }
@@ -398,5 +415,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T11:22:45.815Z"
+  "updatedAt": "2026-12-27T15:24:20.606Z"
 }
