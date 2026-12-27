@@ -385,6 +385,23 @@
           "createdAt": "2026-12-27T15:24:20.063Z",
           "updatedAt": "2026-12-27T15:24:20.091Z",
           "children": []
+        },
+        {
+          "id": "folder-1798386913626-zdk3",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 6 (The Excellent Example & Divine Self-Sufficiency)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۶ (اسوۂ حسنہ اور غنائے الٰہی)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/19fPNya9-xD9HBeTXmajqAZSLKyb3oA5R/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1aqKMsnBbuVWfcg9h8A2J8OJAAt7O3w3C=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T15:55:13.630Z",
+          "updatedAt": "2026-12-27T15:55:13.652Z",
+          "children": []
         }
       ]
     }
@@ -415,5 +432,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T15:24:20.606Z"
+  "updatedAt": "2026-12-27T15:55:14.174Z"
 }
