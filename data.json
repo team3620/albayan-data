@@ -351,6 +351,23 @@
           "createdAt": "2026-12-27T10:50:35.882Z",
           "updatedAt": "2026-12-27T10:50:35.884Z",
           "children": []
+        },
+        {
+          "id": "folder-1798370565284-bru3",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 4 (The Excellent Example of Prophet Ibrahim [Abraham])",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۴ (حضرت ابراہیم علیہ السلام کا اسوۂ حسنہ)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1vFSuXVgUgpA3dHsYw8Hk_Xkkvi2NhUa3/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1qtCoaa-sfdQ8PhPRzqAeXJ_7ACq2br1a=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T11:22:45.285Z",
+          "updatedAt": "2026-12-27T11:22:45.297Z",
+          "children": []
         }
       ]
     }
@@ -381,5 +398,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T10:50:36.394Z"
+  "updatedAt": "2026-12-27T11:22:45.815Z"
 }
