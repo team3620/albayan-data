@@ -247,6 +247,20 @@
           "createdAt": "2026-12-26T16:46:46.682Z",
           "updatedAt": "2026-12-26T16:46:46.682Z",
           "children": []
+        },
+        {
+          "id": "folder-1798356764753-vk21",
+          "type": "folder",
+          "category": "Other",
+          "title": "The Beneficial Discourse on the Tafsir of Surah Al-Mumtahanah",
+          "titleAlt": "سورۂ ممتحنہ: تعارف اور تفسیری مباحث",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1Ltn28Ai54trwbYiajxIzPWCIS_tZ6-jj/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-27T07:32:44.753Z",
+          "updatedAt": "2026-12-27T07:32:44.770Z",
+          "children": []
         }
       ]
     }
@@ -277,5 +291,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T07:21:23.506Z"
+  "updatedAt": "2026-12-27T07:32:45.274Z"
 }
