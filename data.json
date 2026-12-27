@@ -300,6 +300,23 @@
           "createdAt": "2026-12-27T09:21:23.349Z",
           "updatedAt": "2026-12-27T09:24:13.580Z",
           "children": []
+        },
+        {
+          "id": "folder-1798366042663-8a3k",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 1 (Loyalty of Faith & Prohibition of Secret Alliances)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۱ (ایمانی وفاداری اور ممانعتِ دوستانہ راز داری)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1WnleneLpAmLALL1Xaokto53gvFiCjckA/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/14U8WNgTWz_UmYV5MW4r6jmeB4LjUe0rt=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T10:07:22.666Z",
+          "updatedAt": "2026-12-27T10:07:22.688Z",
+          "children": []
         }
       ]
     }
@@ -330,5 +347,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T09:24:14.082Z"
+  "updatedAt": "2026-12-27T10:07:23.212Z"
 }
