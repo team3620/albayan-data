@@ -266,6 +266,23 @@
           "createdAt": "2026-12-27T07:32:44.753Z",
           "updatedAt": "2026-12-27T07:35:47.556Z",
           "children": []
+        },
+        {
+          "id": "folder-1798362070946-t52a",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Occasion of Revelation (Asbab al-Nuzul)",
+          "titleAlt": "سورۂ ممتحنہ: شانِ نزول (واقعۂ حاطب بن ابی بلتعہؓ)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1BoAhrNpzCh7vKMfdkH_2HlbLFFR0hmn0/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Qur'an",
+            "Tafseer"
+          ],
+          "createdAt": "2026-12-27T09:01:10.947Z",
+          "updatedAt": "2026-12-27T09:01:10.957Z",
+          "children": []
         }
       ]
     }
@@ -296,5 +313,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T07:41:54.509Z"
+  "updatedAt": "2026-12-27T09:01:11.465Z"
 }
