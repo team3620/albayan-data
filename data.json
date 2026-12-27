@@ -224,15 +224,15 @@
     {
       "id": "folder-1798303093228-640e",
       "type": "folder",
-      "category": "Other",
+      "category": "Image",
       "title": "al-Mumtahinah",
       "titleAlt": "",
       "description": "",
       "link": "",
-      "cover": "https://lh3.googleusercontent.com/d/1fQ17q9WSSIpBiEKi4iiSVXer2gvsCgwm=w1000",
+      "cover": "https://lh3.googleusercontent.com/d/1G_8PZsndkN5KvgmVeC9ga741jLpXNer8=w1000",
       "tags": [],
       "createdAt": "2026-12-26T16:38:13.228Z",
-      "updatedAt": "2026-12-26T17:15:04.516Z",
+      "updatedAt": "2026-12-27T07:21:22.973Z",
       "children": [
         {
           "id": "folder-1798303606682-11w6",
@@ -277,5 +277,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-26T17:15:05.025Z"
+  "updatedAt": "2026-12-27T07:21:23.506Z"
 }
