@@ -319,6 +319,23 @@
           "children": []
         }
       ]
+    },
+    {
+      "id": "folder-1798367267687-ey9b",
+      "type": "folder",
+      "category": "Qur'an",
+      "title": "Surah Al-Mumtahinah: Verse 2 (The Hostility of the Enemies & Their Intentions)",
+      "titleAlt": "سورۂ ممتحنہ: آیت ۲ (دشمنوں کی عداوت اور ان کے عزائم)",
+      "description": "",
+      "link": "https://drive.google.com/file/d/1YRw5Wv26cStB-mWEWUSc92st94-1M0ze/view?usp=drivesdk",
+      "cover": "https://lh3.googleusercontent.com/d/1ZRYiAzf1Dl-d2rxqPyCygKG500qQai51=w1000",
+      "tags": [
+        "Tafseer",
+        "Exegesis"
+      ],
+      "createdAt": "2026-12-27T10:27:47.689Z",
+      "updatedAt": "2026-12-27T10:27:47.704Z",
+      "children": []
     }
   ],
   "researchData": [
@@ -347,5 +364,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T10:07:23.212Z"
+  "updatedAt": "2026-12-27T10:27:48.226Z"
 }
