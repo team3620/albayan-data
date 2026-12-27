@@ -334,6 +334,23 @@
           "createdAt": "2026-12-27T10:27:47.689Z",
           "updatedAt": "2026-12-27T10:27:47.704Z",
           "children": []
+        },
+        {
+          "id": "folder-1798368635880-6ymg",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 3 (The Futility of Kinship and Children on Judgment Day)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۳ (قرابت اور اولاد کی بے نفعی)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1c1narsdU29Zx19vhnAMlVWGQ_7tQNAzZ/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1Vo2z6OAX9-UX-_L-6MFkK-eDp_HREhhW=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-27T10:50:35.882Z",
+          "updatedAt": "2026-12-27T10:50:35.884Z",
+          "children": []
         }
       ]
     }
@@ -364,5 +381,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T10:46:51.911Z"
+  "updatedAt": "2026-12-27T10:50:36.394Z"
 }
