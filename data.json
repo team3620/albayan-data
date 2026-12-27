@@ -251,15 +251,18 @@
         {
           "id": "folder-1798356764753-vk21",
           "type": "folder",
-          "category": "Other",
+          "category": "Qur'an",
           "title": "The Beneficial Discourse on the Tafsir of Surah Al-Mumtahanah",
           "titleAlt": "سورۂ ممتحنہ: تعارف اور تفسیری مباحث",
           "description": "",
           "link": "https://drive.google.com/file/d/1Ltn28Ai54trwbYiajxIzPWCIS_tZ6-jj/view?usp=drivesdk",
-          "cover": "",
-          "tags": [],
+          "cover": "https://lh3.googleusercontent.com/d/12trEFQ5BYhIydyGcbVaaXu_H2OoU_w4Z=w1000",
+          "tags": [
+            "Qur'an",
+            "Tafseer"
+          ],
           "createdAt": "2026-12-27T07:32:44.753Z",
-          "updatedAt": "2026-12-27T07:32:44.770Z",
+          "updatedAt": "2026-12-27T07:35:47.556Z",
           "children": []
         }
       ]
@@ -291,5 +294,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T07:32:45.274Z"
+  "updatedAt": "2026-12-27T07:35:48.057Z"
 }
