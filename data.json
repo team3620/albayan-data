@@ -226,13 +226,13 @@
       "type": "folder",
       "category": "Image",
       "title": "al-Mumtahinah",
-      "titleAlt": "",
+      "titleAlt": "سورۂ ممتحنہ",
       "description": "",
       "link": "",
       "cover": "https://lh3.googleusercontent.com/d/1G_8PZsndkN5KvgmVeC9ga741jLpXNer8=w1000",
       "tags": [],
       "createdAt": "2026-12-26T16:38:13.228Z",
-      "updatedAt": "2026-12-27T07:21:22.973Z",
+      "updatedAt": "2026-12-27T07:37:37.186Z",
       "children": [
         {
           "id": "folder-1798303606682-11w6",
@@ -294,5 +294,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-27T07:35:48.057Z"
+  "updatedAt": "2026-12-27T07:37:37.687Z"
 }
