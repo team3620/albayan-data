@@ -436,25 +436,25 @@
           "createdAt": "2026-12-27T17:11:11.443Z",
           "updatedAt": "2026-12-28T07:06:22.629Z",
           "children": []
+        },
+        {
+          "id": "folder-1798442635106-euwj",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 9 (Prohibition of Alliances with Persecutors)",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۹ (محارب دشمنوں سے دوستی کی ممانعت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/139quIe4SEpKEf4yF6IJAwf7duVHfRI_-/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/11o8G3uweSW8KTGrtobqdgGukaFSAYrie=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T07:23:55.110Z",
+          "updatedAt": "2026-12-28T07:23:55.134Z",
+          "children": []
         }
       ]
-    },
-    {
-      "id": "folder-1798442635106-euwj",
-      "type": "folder",
-      "category": "Qur'an",
-      "title": "Surah Al-Mumtahinah: Verse 9 (Prohibition of Alliances with Persecutors)",
-      "titleAlt": "سورۂ ممتحنہ: آیت ۹ (محارب دشمنوں سے دوستی کی ممانعت)",
-      "description": "",
-      "link": "https://drive.google.com/file/d/139quIe4SEpKEf4yF6IJAwf7duVHfRI_-/view?usp=drivesdk",
-      "cover": "https://lh3.googleusercontent.com/d/11o8G3uweSW8KTGrtobqdgGukaFSAYrie=w1000",
-      "tags": [
-        "Tafseer",
-        "Exegesis"
-      ],
-      "createdAt": "2026-12-28T07:23:55.110Z",
-      "updatedAt": "2026-12-28T07:23:55.134Z",
-      "children": []
     }
   ],
   "researchData": [
@@ -483,5 +483,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T07:23:55.655Z"
+  "updatedAt": "2026-12-28T07:24:12.200Z"
 }
