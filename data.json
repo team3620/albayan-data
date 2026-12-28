@@ -217,6 +217,20 @@
           "createdAt": "2026-12-26T15:49:12.341Z",
           "updatedAt": "2026-12-26T15:52:08.983Z",
           "children": []
+        },
+        {
+          "id": "folder-1798456584630-uld3",
+          "type": "folder",
+          "category": "Other",
+          "title": "Surah Al-Hashr: Verse 7 (The System of Fai, Economic Justice & Obedience to the Messenger)",
+          "titleAlt": "سورۂ حشر: آیت ۷ (نظامِ فے، معاشی عدل اور اطاعتِ رسولﷺ)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1PuDZosqb0MuTFWsL8N1XXXYLawiB0VO_/view?usp=drivesdk",
+          "cover": "",
+          "tags": [],
+          "createdAt": "2026-12-28T11:16:24.630Z",
+          "updatedAt": "2026-12-28T11:16:24.641Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -534,5 +548,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T10:51:23.032Z"
+  "updatedAt": "2026-12-28T11:16:25.145Z"
 }
