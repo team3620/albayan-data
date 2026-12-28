@@ -285,6 +285,23 @@
           "createdAt": "2026-12-28T15:31:53.317Z",
           "updatedAt": "2026-12-28T15:31:53.348Z",
           "children": []
+        },
+        {
+          "id": "folder-1798473394959-40gq",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 10 (Prayer for Earlier Believers & Purification of Hearts)",
+          "titleAlt": "سورۂ حشر: آیت ۱۰ (سابقہ اہلِ ایمان کے لیے دعائے مغفرت اور دلوں کی پاکیزگی)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1DHjD7hnrtS9XEpQDB_HedBTzYoxHvA37/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1cDbgiOJBGuB02yRlKPi1Yk_w0le0xQJD=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T15:56:34.963Z",
+          "updatedAt": "2026-12-28T15:56:34.986Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -602,5 +619,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T15:31:53.871Z"
+  "updatedAt": "2026-12-28T15:56:35.506Z"
 }
