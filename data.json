@@ -234,6 +234,23 @@
           "createdAt": "2026-12-28T11:16:24.630Z",
           "updatedAt": "2026-12-28T11:18:37.229Z",
           "children": []
+        },
+        {
+          "id": "folder-1798458626516-hpnv",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 8 (The Sacrifices, Sincerity & True Faith of the Poor Emigrants)",
+          "titleAlt": "سورۂ حشر: آیت ۸ (فقرائے مہاجرین کی قربانی، اخلاص اور صدقِ ایمان)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1tmWr5J5nFvkZzzuyCSJ12f0Ja0-Mml3d/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1QtGy6Y83TTtTJt3hmZrzWxddnGhmCnlN=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T11:50:26.518Z",
+          "updatedAt": "2026-12-28T11:50:26.530Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -551,5 +568,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T11:18:37.732Z"
+  "updatedAt": "2026-12-28T11:50:27.054Z"
 }
