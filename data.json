@@ -302,6 +302,23 @@
           "createdAt": "2026-12-28T15:56:34.963Z",
           "updatedAt": "2026-12-28T15:56:34.986Z",
           "children": []
+        },
+        {
+          "id": "folder-1798474611640-ke93",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 11 (The False Promises of the Hypocrites & Support for Banu Nadir)",
+          "titleAlt": "سورۂ حشر: آیت ۱۱ (منافقین کے جھوٹے وعدے اور بنو نضیر کی حمایت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1HQbQ4MUTvnFOKMujjvIMyXLJiZFI0mmQ/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/17JDSNUZIJz8oZZwmXm6uOFDTqSGf3X1r=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T16:16:51.640Z",
+          "updatedAt": "2026-12-28T16:16:51.656Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -619,5 +636,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T15:56:35.506Z"
+  "updatedAt": "2026-12-28T16:16:52.171Z"
 }
