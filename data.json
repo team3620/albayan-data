@@ -487,6 +487,23 @@
           "createdAt": "2026-12-28T10:28:17.878Z",
           "updatedAt": "2026-12-28T10:30:16.990Z",
           "children": []
+        },
+        {
+          "id": "folder-1798454996449-bp8u",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Mumtahinah: Verse 12 (The Pledge of Allegiance of Believing Women [Bay'at al-Nisa])",
+          "titleAlt": "سورۂ ممتحنہ: آیت ۱۲ (بیعتِ نساء اور اخلاقی اصول) (ذیلی عنوان: عورتوں کی بیعت، شرائطِ بیعت اور ایمانی و اخلاقی عہد)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1NydWaUYRkVFgtmOhnru9z_z-va_5K5um/view?usp=drivesdk",
+          "cover": "",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T10:49:56.451Z",
+          "updatedAt": "2026-12-28T10:49:56.466Z",
+          "children": []
         }
       ]
     }
@@ -517,5 +534,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T10:30:17.497Z"
+  "updatedAt": "2026-12-28T10:49:56.988Z"
 }
