@@ -268,6 +268,23 @@
           "createdAt": "2026-12-28T12:13:25.857Z",
           "updatedAt": "2026-12-28T12:13:25.873Z",
           "children": []
+        },
+        {
+          "id": "folder-1798471913315-t2ra",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "How Islam Was Established in Madinah: The Pledges of 'Aqabah & Mus'ab ibn 'Umayr",
+          "titleAlt": "مدینہ میں اسلام کی بنیاد: بیعتِ عقبہ اور حضرت مصعب بن عمیرؓ کی تاریخی جدوجہد",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1mp8-ntRE-INCPDyw8fJiaX64S7UCObxE/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1lc8JHR05W2VJIwX-5nAV2LOHx638ZMuy=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T15:31:53.317Z",
+          "updatedAt": "2026-12-28T15:31:53.348Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -585,5 +602,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T12:13:26.388Z"
+  "updatedAt": "2026-12-28T15:31:53.871Z"
 }
