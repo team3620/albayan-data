@@ -251,6 +251,23 @@
           "createdAt": "2026-12-28T11:50:26.518Z",
           "updatedAt": "2026-12-28T11:50:26.530Z",
           "children": []
+        },
+        {
+          "id": "folder-1798460005855-akav",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 9 (The Love, Selflessness & Sacrifice of the Ansar)",
+          "titleAlt": "سورۂ حشر: آیت ۹ (انصارِ مدینہ کی محبت، ایثار اور بخلِ نفس سے نجات)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1Yp-vGxrGylOCAgdassU4G8RPUHqB6OI9/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/13zvXlv-HSHKsNDzdk7QAD5L3p0CHLtd3=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-28T12:13:25.857Z",
+          "updatedAt": "2026-12-28T12:13:25.873Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -568,5 +585,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T11:50:27.054Z"
+  "updatedAt": "2026-12-28T12:13:26.388Z"
 }
