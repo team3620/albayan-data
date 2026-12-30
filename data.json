@@ -370,6 +370,23 @@
           "createdAt": "2026-12-30T12:40:30.909Z",
           "updatedAt": "2026-12-30T12:40:30.930Z",
           "children": []
+        },
+        {
+          "id": "folder-1798635051807-imvw",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 14 (Outward Unity & Inner Discord)",
+          "titleAlt": "سورۂ حشر: آیت ۱۴ (ظاہری اتحاد اور باطنی انتشار)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1CMABC2JCE3X0axFw16vEW-j9d9czZ8-c/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1prYJSHyZ2gh-rvFIKhLY3IcvU_2Sq645=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-30T12:50:51.808Z",
+          "updatedAt": "2026-12-30T12:50:51.819Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -687,5 +704,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T12:40:46.295Z"
+  "updatedAt": "2026-12-30T12:50:52.328Z"
 }
