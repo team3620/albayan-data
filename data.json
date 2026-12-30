@@ -727,6 +727,23 @@
           "children": []
         }
       ]
+    },
+    {
+      "id": "folder-1798637323401-492x",
+      "type": "folder",
+      "category": "Qur'an",
+      "title": "Surah Al-Hashr: The Final Ruku' (Taqwa, Self-Accountability & Knowledge of Allah)",
+      "titleAlt": "سورۂ حشر: آخری رکوع (تقویٰ، محاسبۂ نفس اور معرفتِ الٰہی)",
+      "description": "",
+      "link": "https://drive.google.com/file/d/1mk9cWJx0V9jSnQvhIWxDwvCfEC5Gh9dh/view?usp=drivesdk",
+      "cover": "https://lh3.googleusercontent.com/d/1mMpOwHsnhB0d9baEb9oTvM5O-IbZ1yrZ=w1000",
+      "tags": [
+        "Tafseer",
+        "Exegesis"
+      ],
+      "createdAt": "2026-12-30T13:28:43.405Z",
+      "updatedAt": "2026-12-30T13:28:43.430Z",
+      "children": []
     }
   ],
   "researchData": [
@@ -755,5 +772,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T13:17:51.071Z"
+  "updatedAt": "2026-12-30T13:28:43.956Z"
 }
