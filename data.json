@@ -319,6 +319,23 @@
           "createdAt": "2026-12-28T16:16:51.640Z",
           "updatedAt": "2026-12-28T16:16:51.656Z",
           "children": []
+        },
+        {
+          "id": "folder-1798633227723-f1pn",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 12 (The Betrayal & Empty Promises of the Hypocrites)",
+          "titleAlt": "سورۂ حشر: آیت ۱۲ (منافقین کی بے وفائی اور جھوٹے وعدوں کا انجام)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/17j3oad8AtaBbwkFACBPr9pzExyMRMowP/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/10Faexk3KmiRpTM_oQYYQtCD7zfAfuvra=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-30T12:20:27.725Z",
+          "updatedAt": "2026-12-30T12:20:27.747Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -636,5 +653,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-28T16:16:52.171Z"
+  "updatedAt": "2026-12-30T12:20:28.269Z"
 }
