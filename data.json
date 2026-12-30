@@ -336,6 +336,23 @@
           "createdAt": "2026-12-30T12:20:27.725Z",
           "updatedAt": "2026-12-30T12:20:27.747Z",
           "children": []
+        },
+        {
+          "id": "folder-1798633800310-bje6",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "The Rhetorical Miracle of the Qur'an and Its Prophecies of the Unseen",
+          "titleAlt": "سورۂ حشر: قرآن کا بیانی اعجاز اور غیب کی خبر",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1SoF8nOuoAROZ6k5QK4qwAuWKTvEcWHXz/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1ia7PIfnkXZFv6VdNo8Juu9u8Ht_0dtl1=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-30T12:30:00.312Z",
+          "updatedAt": "2026-12-30T12:30:00.332Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -653,5 +670,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T12:20:28.269Z"
+  "updatedAt": "2026-12-30T12:30:00.855Z"
 }
