@@ -404,6 +404,23 @@
           "createdAt": "2026-12-30T13:02:44.352Z",
           "updatedAt": "2026-12-30T13:02:44.372Z",
           "children": []
+        },
+        {
+          "id": "folder-1798636236036-dc56",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 16 (The Parable of Satan & His Deception)",
+          "titleAlt": "سورۂ حشر: آیت ۱۶ (شیطان کی فریب کاری اور براءت)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1RL9lHoxq_hbrDMREM0HeipwH1mYsn5uF/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1nOVNq9HwFEHeIk92Z-pd5PdwPXcgmQPe=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-30T13:10:36.038Z",
+          "updatedAt": "2026-12-30T13:10:36.055Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -721,5 +738,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T13:02:44.887Z"
+  "updatedAt": "2026-12-30T13:10:36.574Z"
 }
