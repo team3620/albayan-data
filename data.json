@@ -642,6 +642,23 @@
           "children": []
         }
       ]
+    },
+    {
+      "id": "folder-1798634430904-sra5",
+      "type": "folder",
+      "category": "Qur'an",
+      "title": "Surah Al-Hashr: Verse 13 (The Awe of Muslims & Their Lack of Understanding)",
+      "titleAlt": "سورۂ حشر: آیت ۱۳ (مسلمانوں کا رعب اور عدمِ فہم)",
+      "description": "",
+      "link": "https://drive.google.com/file/d/1tTVLMydlksbF6Ck0MHpkZNhgLfmx-B3a/view?usp=drivesdk",
+      "cover": "https://lh3.googleusercontent.com/d/12syd0DDT2VDpI-cy1ORgcPSAYT8tbacm=w1000",
+      "tags": [
+        "Tafseer",
+        "Exegesis"
+      ],
+      "createdAt": "2026-12-30T12:40:30.909Z",
+      "updatedAt": "2026-12-30T12:40:30.930Z",
+      "children": []
     }
   ],
   "researchData": [
@@ -670,5 +687,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T12:30:00.855Z"
+  "updatedAt": "2026-12-30T12:40:31.463Z"
 }
