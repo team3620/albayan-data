@@ -421,6 +421,23 @@
           "createdAt": "2026-12-30T13:10:36.038Z",
           "updatedAt": "2026-12-30T13:10:36.055Z",
           "children": []
+        },
+        {
+          "id": "folder-1798636659263-isxj",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Al-Hashr: Verse 17 (The Ultimate Fate of Both & Requital of Wrongdoers)",
+          "titleAlt": "سورۂ حشر: آیت ۱۷ (شیطان اور گمراہ ہونے والے کا انجام)",
+          "description": "",
+          "link": "https://drive.google.com/file/d/190uJYiwhfeWLriz1VVovI5W3nXZobllv/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/1NF_FqZOptdFwwH7xUT55fj_NSH8p1scv=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2026-12-30T13:17:39.267Z",
+          "updatedAt": "2026-12-30T13:17:39.295Z",
+          "children": []
         }
       ],
       "titleAlt": ""
@@ -710,23 +727,6 @@
           "children": []
         }
       ]
-    },
-    {
-      "id": "folder-1798636659263-isxj",
-      "type": "folder",
-      "category": "Qur'an",
-      "title": "Surah Al-Hashr: Verse 17 (The Ultimate Fate of Both & Requital of Wrongdoers)",
-      "titleAlt": "سورۂ حشر: آیت ۱۷ (شیطان اور گمراہ ہونے والے کا انجام)",
-      "description": "",
-      "link": "https://drive.google.com/file/d/190uJYiwhfeWLriz1VVovI5W3nXZobllv/view?usp=drivesdk",
-      "cover": "https://lh3.googleusercontent.com/d/1NF_FqZOptdFwwH7xUT55fj_NSH8p1scv=w1000",
-      "tags": [
-        "Tafseer",
-        "Exegesis"
-      ],
-      "createdAt": "2026-12-30T13:17:39.267Z",
-      "updatedAt": "2026-12-30T13:17:39.295Z",
-      "children": []
     }
   ],
   "researchData": [
@@ -755,5 +755,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T13:17:39.822Z"
+  "updatedAt": "2026-12-30T13:17:51.071Z"
 }
