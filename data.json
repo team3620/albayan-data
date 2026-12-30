@@ -744,6 +744,20 @@
           "children": []
         }
       ]
+    },
+    {
+      "id": "folder-1798658300052-sk1o",
+      "type": "folder",
+      "category": "Qur'an",
+      "title": "ad-Dukhān",
+      "titleAlt": "سُورَةُ الدُّخَانِ",
+      "description": "",
+      "link": "",
+      "cover": "https://lh3.googleusercontent.com/d/1C2fKfq__cY-uIWg3dZkL4xIVYGelypw8=w1000",
+      "tags": [],
+      "createdAt": "2026-12-30T19:18:20.054Z",
+      "updatedAt": "2026-12-30T19:18:20.068Z",
+      "children": []
     }
   ],
   "researchData": [
@@ -772,5 +786,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2026-12-30T13:28:56.722Z"
+  "updatedAt": "2026-12-30T19:18:20.588Z"
 }
