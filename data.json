@@ -805,6 +805,23 @@
           "createdAt": "2027-01-01T16:09:24.966Z",
           "updatedAt": "2027-01-01T16:09:24.972Z",
           "children": []
+        },
+        {
+          "id": "folder-1798820506101-8w3n",
+          "type": "folder",
+          "category": "Qur'an",
+          "title": "Surah Ad-Dukhan: Verses 1–2 — Hā-Mīm • By the Manifest Book",
+          "titleAlt": "سورۂ دخان: آیات ۱–۲ — حٰمٓ • وَالْكِتَابِ الْمُبِينِ",
+          "description": "",
+          "link": "https://drive.google.com/file/d/1JhOztVJie1n2t5-D4eTF3cRWsGoJolNn/view?usp=drivesdk",
+          "cover": "https://lh3.googleusercontent.com/d/14Pti7XP-BrDkXizJbqqzkxpbgVXkcjwb=w1000",
+          "tags": [
+            "Tafseer",
+            "Exegesis"
+          ],
+          "createdAt": "2027-01-01T16:21:46.103Z",
+          "updatedAt": "2027-01-01T16:21:46.109Z",
+          "children": []
         }
       ]
     }
@@ -835,5 +852,5 @@
     "Image",
     "Historical and Statistical Research,Religion & Society"
   ],
-  "updatedAt": "2027-01-01T16:09:25.478Z"
+  "updatedAt": "2027-01-01T16:21:46.617Z"
 }
